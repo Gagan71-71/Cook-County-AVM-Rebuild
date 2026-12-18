@@ -1,0 +1,8 @@
+﻿Rule,10%,25%,50%,COD at 25%,Gap at 25%
+No review,0%,0%,0%,20.79,0.059
+Random (mean of 20 draws),10%,24%,50%,20.47,0.065
+Four-signal score,34%,59%,80%,19.98,0.093
+Learned policy,59%,78%,91%,19.66,0.073
+"Learned, equal share per value tier",41%,76%,90%,19.74,0.073
+"Learned, cheapest tier weighted 1.5",48%,77%,89%,19.73,0.077
+Review of every home (actual),100%,100%,100%,19.35,0.073

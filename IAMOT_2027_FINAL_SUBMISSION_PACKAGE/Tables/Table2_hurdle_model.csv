@@ -1,0 +1,17 @@
+﻿Quantity,2019,2020
+Sold homes / homes changed by review,"11,241 / 5,602","7,776 / 2,087"
+(a) Whether a home was changed (log odds),,
+Slope on absolute error,"2.10 (0.76, 3.45)","2.78 (1.62, 3.91)"
+SD of township intercepts,"2.53 (1.70, 3.81)","0.93 (0.46, 1.78)"
+SD of township slopes,"2.22 (1.32, 3.68)","1.59 (0.82, 3.01)"
+SD of neighborhood intercepts,"1.00 (0.87, 1.15)","1.14 (1.00, 1.31)"
+"(b) Size of change, changed homes",,
+Slope on signed error (−1 = full correction),"−0.27 (−0.50, −0.04)","−0.46 (−0.57, −0.35)"
+SD of township slopes,"0.39 (0.26, 0.60)","0.15 (0.08, 0.28)"
+Degrees of freedom of the t distribution,"1.39 (1.32, 1.46)","3.00 (2.55, 3.54)"
+Share of the pipeline's error corrected,,
+Actual review,3.2%,13.7%
+"Same homes, each moved by the average response",8.1%,18.3%
+"Same homes, each moved halfway to its sale price",26.8%,18.3%
+"Same number of changes at the largest errors, average response",12.4%,26.8%
+"Same number of changes at the largest errors, halfway",40.8%,26.8%

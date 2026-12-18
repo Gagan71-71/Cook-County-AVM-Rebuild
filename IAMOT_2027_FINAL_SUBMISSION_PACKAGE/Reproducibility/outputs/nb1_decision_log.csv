@@ -1,0 +1,9 @@
+decision,choice,reason
+Home types,"Classes 202-212, 234, 278, 295 (single/multi-family); condos excluded",Condos use a different model; 2019 condo pipeline values include placeholders
+Value units,Market value = AV x 10,Residential level of assessment is 10%
+Changed by a step,|new/old - 1| > 0.5%,"Mailed values are rounded; smaller gaps are rounding, not review"
+2020 scope,Pipeline-referenced homes; Proviso & Thornton dropped,Mailed values there skip the published COVID step
+Sales,"Warranty/trustee deeds, single parcel, >= $10k, county filters",Approximate arm's-length sales
+Benchmark year,Sales during the assessment year,Out-of-sample for the model (trained on earlier sales)
+Outliers,Drop if ratio beyond 3 x IQR at any stage,IAAO trimming; same homes compared at every stage
+Price tiers,Quartiles of sale price within each year,Standard vertical-equity check; robustness uses prior-year value

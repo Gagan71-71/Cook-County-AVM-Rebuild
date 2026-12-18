@@ -1,0 +1,6 @@
+﻿Step,2019,2020
+"Residential homes with a value before review, matched to mailed values","293,521","296,494"
+Homes in scope (2020: excluding Proviso and Thornton; 9 townships),"293,521","201,760"
+"Sold in the assessment year (arm's-length), all stage values ≥ $10,000","11,435","7,952"
+Ratio outliers trimmed (3 × IQR at any stage),194,176
+Sold homes analysed,"11,241","7,776"

@@ -1,0 +1,9 @@
+year,variable,neighborhoods,morans_I,p_perm
+2019,review rate,208,0.7918660614341014,0.001
+2019,pipeline error,208,0.3075696357368726,0.001
+2019,review rate net of error,208,0.7842721703863967,0.001
+2019,review rate net of error and township,208,-0.03082664903026856,0.242
+2020,review rate,185,0.3054764188789591,0.001
+2020,pipeline error,185,0.437879380411632,0.001
+2020,review rate net of error,185,0.1366074726966263,0.001
+2020,review rate net of error and township,185,0.03459637193129139,0.156

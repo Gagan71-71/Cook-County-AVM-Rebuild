@@ -1,0 +1,33 @@
+year,stage,tier,median_ratio
+2019,Model,Q1 cheapest,0.9112160493372606
+2019,Model,Q2,0.9350677419354839
+2019,Model,Q3,0.9052458412471253
+2019,Model,Q4 priciest,0.9389294215953308
+2019,Pipeline (model and rules),Q1 cheapest,1.0162089138674257
+2019,Pipeline (model and rules),Q2,1.0014430508474577
+2019,Pipeline (model and rules),Q3,0.9410671545988258
+2019,Pipeline (model and rules),Q4 priciest,0.9509725917597562
+2019,After desk review (mailed),Q1 cheapest,1.0093680555555555
+2019,After desk review (mailed),Q2,1.002595673876872
+2019,After desk review (mailed),Q3,0.945027163352214
+2019,After desk review (mailed),Q4 priciest,0.9594094188376754
+2019,After appeals (final),Q1 cheapest,0.9997456140350878
+2019,After appeals (final),Q2,0.9884262295081967
+2019,After appeals (final),Q3,0.9347780091989933
+2019,After appeals (final),Q4 priciest,0.9350839743589744
+2020,Pipeline (model and rules),Q1 cheapest,0.9761015384615385
+2020,Pipeline (model and rules),Q2,0.9085952173913043
+2020,Pipeline (model and rules),Q3,0.8668645491572624
+2020,Pipeline (model and rules),Q4 priciest,0.9059086853932363
+2020,After COVID rule,Q1 cheapest,0.8723666666666666
+2020,After COVID rule,Q2,0.811080652425098
+2020,After COVID rule,Q3,0.7745045714005386
+2020,After COVID rule,Q4 priciest,0.8131849289265891
+2020,After desk review (mailed),Q1 cheapest,0.9231384615384616
+2020,After desk review (mailed),Q2,0.8298591549295775
+2020,After desk review (mailed),Q3,0.7923333333333333
+2020,After desk review (mailed),Q4 priciest,0.8502666666666666
+2020,After appeals (final),Q1 cheapest,0.9124705882352941
+2020,After appeals (final),Q2,0.8257611241217798
+2020,After appeals (final),Q3,0.788515406162465
+2020,After appeals (final),Q4 priciest,0.8422947368421053
